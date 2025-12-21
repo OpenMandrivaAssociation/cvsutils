@@ -14,6 +14,11 @@ Source0:	http://www.red-bean.com/cvsutils/releases/%name-%version.tar.gz
 BuildRoot:	%_tmppath/%name-buildroot
 BuildArch:	noarch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 CVS Utilities is a collection of scripts, mostly in the Perl language,
 that allow you to manage the files in the CVS working directory.
