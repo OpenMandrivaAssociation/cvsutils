@@ -1,6 +1,6 @@
 %define	name	cvsutils
 %define	version	0.2.5
-%define release	3
+%define release	4
 %define	Summary	Collection of useful CVS scripts
 
 Summary:	%Summary
